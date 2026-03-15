@@ -66,7 +66,7 @@ I bridge the gap between IT infrastructure and data-driven decision making. I sp
 
 ## 💼 Professional Experience  
 
-### 👨‍🏫 **Assistant Teacher & IT Coordinator**  
+### 👨‍🏫 **IT Coordinator**  
 *Gajera School, Katargam, Surat | 2023 – Present*  
 
 - 📌 Delivered instruction on computer fundamentals and core programming logic.
@@ -89,7 +89,7 @@ I bridge the gap between IT infrastructure and data-driven decision making. I sp
 
 ---
 
-### 🏫 **Vice Principal , IT Systems Support & Computer Instructor**  
+### 🏫 **IT Systems Support & Computer Instructor**  
 *Matoshree English Medium, Surat | 2023 – 2025*  
 
 - 📌 Oversaw daily school operations and academic planning using internal management platforms.
@@ -110,7 +110,7 @@ I bridge the gap between IT infrastructure and data-driven decision making. I sp
 
 ---
 
-### 💻 **Assistant Teacher (IT Support) & Technical Supervisor**  
+### 💻 **IT Support & Technical Supervisor**  
 *Maruti Vidhyalaya | 2015 – 2023*  
 -  📌 Supervised computer lab operations and managed school management software systems.
 -  📌 Operated accounting software platforms to support financial operations and system processing.
