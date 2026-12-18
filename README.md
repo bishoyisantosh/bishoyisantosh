@@ -1,65 +1,66 @@
-<h1 align="center">✨ Santoshkumar Bishoyi ✨</h1>
-<h3 align="center">IT Support 💻 | Computer Education 📚 | Digital Learning ⚡</h3>
-<p align="center"><b>Santosh Bishoyi · Surat, Gujarat, India</b><br/>Educator and IT support professional sharing practical computer learning resources, classroom activities and interactive HTML games.</p>
+<p align="center"><img src="assets/santoshbishoyi/profile-hero.gif" width="100%" alt="SANTOSHBISHOYI Cyberverse 3D animated profile banner, Santosh Bishoyi, educator and IT support" /></p>
 
-<div align="center"><img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" alt="Animated technology workspace" /></div>
+<h1 align="center">⚡ Santoshkumar Bishoyi</h1>
+<p align="center"><b>Santosh Bishoyi · Educator · IT Support · Digital Learning</b><br/><sub>PERSONAL THEME: SANTOSHBISHOYI // CYBERVERSE 3D</sub></p>
 
-<img align="right" height="300" width="430" src="https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3.gif" alt="Animated computer workspace" />
+<p align="center">
+<a href="https://bishoyisantosh.github.io/"><img src="assets/santoshbishoyi/play.svg" width="23%" alt="Play computer learning games" /></a>
+<a href="https://www.linkedin.com/in/santosh-bishoyi/"><img src="assets/santoshbishoyi/linkedin.svg" width="23%" alt="Santosh Bishoyi on LinkedIn" /></a>
+<a href="https://sites.google.com/view/santoshbishoyi/home"><img src="assets/santoshbishoyi/google-site.svg" width="23%" alt="Santosh Bishoyi Google Site" /></a>
+<a href="https://bisnext.blogspot.com/"><img src="assets/santoshbishoyi/bisnex.svg" width="23%" alt="BISNEX Tech Education Solutions blog" /></a>
+</p>
 
-### About me
+## 01 / Profile Terminal
 
-I work with computer education, school software, digital documents and classroom learning resources. This GitHub profile brings together my educational projects, computer learning games and practical digital tools.
+<p align="center"><img src="assets/santoshbishoyi/profile-card.gif" width="100%" alt="Animated profile card for Santoshkumar Bishoyi, also known as Santosh Bishoyi, educator, IT support and content creator in Surat, Gujarat, India" /></p>
 
-### Areas of work
+I am **Santoshkumar Bishoyi**, also known as **Santosh Bishoyi**, an educator and IT support professional based in **Surat, Gujarat, India**.
 
-- Computer education and learning resources
-- Computer lab and classroom technology support
-- School software and administrative computer work
-- Word, Excel, PowerPoint and digital documentation
-- Interactive quizzes and educational content
+I create practical computer learning resources, interactive quizzes and classroom activities. My work brings together computer education, school software, digital documentation and everyday technology support. I also share learning resources through **BISNEX: Tech · Education · Solutions**.
 
-### Online profiles
+## 02 / My Learning & Technology Stack
 
-<a href="https://www.linkedin.com/in/santosh-bishoyi/"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="30" alt="LinkedIn" /></a>
-<a href="https://github.com/bishoyisantosh"><img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&style=for-the-badge" height="30" alt="GitHub" /></a>
-<a href="https://sites.google.com/view/santoshbishoyi/home"><img src="https://img.shields.io/static/v1?message=Google%20Site&logo=google&label=&color=4285F4&logoColor=white&style=for-the-badge" height="30" alt="Google Site" /></a>
-<a href="https://bishoyisantosh.github.io/"><img src="https://img.shields.io/badge/Play_Games-00ff9d?style=for-the-badge&logo=html5&logoColor=07131a" height="30" alt="Play computer learning games" /></a>
+<p align="center"><img src="assets/santoshbishoyi/learning-stack.gif" width="100%" alt="Custom animated 3D clip art for IT support, digital education and learning games" /></p>
 
-<br clear="both"/>
+| Area | What I work with |
+| --- | --- |
+| 🖥️ IT & school support | Computer labs, classroom technology and school software workflows |
+| 📚 Computer education | Computer fundamentals, student resources, quizzes and practical activities |
+| 📊 Office & digital work | Word, Excel, PowerPoint, reports and digital documentation |
+| 🎮 Interactive learning | Browser-based computer games and chapter practice for Classes 9–12 |
+
+## 03 / Gujarat Student Game Zone
+
+<a href="https://bishoyisantosh.github.io/"><img src="assets/santoshbishoyi/game-terminal.gif" width="100%" alt="Play Learn Level Up: 216 computer learning activities for Classes 9 to 12, Gujarat Student Game Zone" /></a>
+
+<p align="center"><b>રમો · શીખો · આગળ વધો</b><br/>Choose your class and press <b>Play</b>. Free to play. No account required.</p>
+
+<p align="center">
+<a href="https://bishoyisantosh.github.io/class-9/"><img src="assets/santoshbishoyi/class-9.svg" width="23%" alt="Class 9: 45 activities. Play Class 9." /></a>
+<a href="https://bishoyisantosh.github.io/class-10/"><img src="assets/santoshbishoyi/class-10.svg" width="23%" alt="Class 10: 65 activities. Play Class 10." /></a>
+<a href="https://bishoyisantosh.github.io/class-11/"><img src="assets/santoshbishoyi/class-11.svg" width="23%" alt="Class 11: 49 activities. Play Class 11." /></a>
+<a href="https://bishoyisantosh.github.io/class-12/"><img src="assets/santoshbishoyi/class-12.svg" width="23%" alt="Class 12: 57 activities. Play Class 12." /></a>
+</p>
+
+**[Enter the complete game zone →](https://bishoyisantosh.github.io/)**
+
+Explore computer fundamentals, office applications, HTML, spreadsheets, programming concepts and digital safety. The library includes class filters, topic search and a **Surprise me** game launcher.
+
+## 04 / Connect With Me
+
+- **GitHub:** [bishoyisantosh](https://github.com/bishoyisantosh)
+- **LinkedIn:** [Santosh Bishoyi](https://www.linkedin.com/in/santosh-bishoyi/)
+- **Learning website:** [Gujarat Student Game Zone](https://bishoyisantosh.github.io/)
+- **Blog:** [BISNEX](https://bisnext.blogspot.com/)
+
+<details>
+<summary><b>Original animated workspace & GitHub activity</b></summary>
+<br/>
+<p align="center"><img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" alt="Original animated technology workspace" /> <img height="150" src="https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3.gif" alt="Original animated computer workspace" /></p>
+<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=bishoyisantosh&show_icons=true&theme=tokyonight" alt="Santosh Bishoyi GitHub activity statistics" /></p>
+<p align="center"><img src="https://streak-stats.demolab.com?user=bishoyisantosh&locale=en&mode=daily&theme=dark&hide_border=true" alt="Santosh Bishoyi GitHub contribution streak" /></p>
+</details>
 
 ---
 
-<div align="center"><img src="https://streak-stats.demolab.com?user=bishoyisantosh&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="Santosh Bishoyi GitHub contribution streak" /></div>
-
-## Computer Learning Games | Santosh Bishoyi
-
-![Santosh Bishoyi Computer Learning Terminal](https://raw.githubusercontent.com/bishoyisantosh/bishoyisantosh/main/assets/games-terminal.svg)
-
-<p align="center"><a href="https://bishoyisantosh.github.io/"><img src="https://img.shields.io/badge/OPEN_LEARNING_TERMINAL-216_HTML_ACTIVITIES-00ff9d?style=for-the-badge&logo=github&logoColor=00ff9d&labelColor=07131a" alt="Open 216 HTML learning activities" /></a></p>
-
-Select a class and press **Play**. No account is required.
-
-| Class | Activities | Launch |
-| --- | ---: | --- |
-| Class 9 | 45 | [PLAY CLASS 9](https://bishoyisantosh.github.io/class-9/) |
-| Class 10 | 65 | [PLAY CLASS 10](https://bishoyisantosh.github.io/class-10/) |
-| Class 11 | 49 | [PLAY CLASS 11](https://bishoyisantosh.github.io/class-11/) |
-| Class 12 | 57 | [PLAY CLASS 12](https://bishoyisantosh.github.io/class-12/) |
-
-[Browse all games](https://bishoyisantosh.github.io/) · [View the game files](https://github.com/bishoyisantosh/bishoyisantosh.github.io/tree/main/games)
-
-Topics include computer fundamentals, office applications, HTML, spreadsheets, programming concepts and digital safety.
-
-## GitHub Activity
-
-<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=bishoyisantosh&show_icons=true&theme=tokyonight" alt="Santosh Bishoyi GitHub stats" /></p>
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=bishoyisantosh&theme=tokyonight" alt="GitHub streak" /></p>
-<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bishoyisantosh&layout=compact&theme=radical" alt="Languages used across repositories" /></p>
-
-<p align="center">
-<img src="https://media.giphy.com/media/l0HlNQ03J5JxX6lva/giphy.gif" width="120" alt="Animated technology graphic" />
-<img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" width="120" alt="Animated technology graphic" />
-<img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="120" alt="Animated technology graphic" />
-</p>
-
-<p align="center"><b>Santoshkumar Bishoyi · Also known as Santosh Bishoyi</b><br/>Computer education · IT support · Interactive learning</p>
+<p align="center"><b>⚡ SANTOSHBISHOYI // KEEP LEARNING. KEEP CREATING.</b><br/><sub>Santoshkumar Bishoyi · Santosh Bishoyi · Surat, Gujarat, India</sub></p>
