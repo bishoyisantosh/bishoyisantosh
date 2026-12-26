@@ -9,6 +9,7 @@
 <a href="https://sites.google.com/view/santoshbishoyi/home"><img src="assets/santoshbishoyi/google-site.svg" width="23%" alt="Santosh Bishoyi Google Site" /></a>
 <a href="https://bisnext.blogspot.com/"><img src="assets/santoshbishoyi/bisnex.svg" width="23%" alt="BISNEX Tech Education Solutions blog" /></a>
 </p>
+<p align="center"><a href="https://techdivit.blogspot.com/"><b>TechDivit · Technology, Learning &amp; Discovery ↗</b></a></p>
 
 ## 01 / Profile Terminal
 
@@ -16,7 +17,7 @@
 
 I am **Santoshkumar Bishoyi**, also known as **Santosh Bishoyi**, an educator and IT support professional based in **Surat, Gujarat, India**.
 
-I create practical computer learning resources, interactive quizzes and classroom activities. My work brings together computer education, school software, digital documentation and everyday technology support. I also share learning resources through **BISNEX: Tech · Education · Solutions**.
+I create practical computer learning resources, interactive quizzes and classroom activities. My work brings together computer education, school software, digital documentation and everyday technology support. I also share learning resources through **BISNEX: Tech · Education · Solutions** and **[TechDivit](https://techdivit.blogspot.com/)**, a platform for games, education, useful knowledge and technology.
 
 ## 02 / My Learning & Technology Stack
 
@@ -51,7 +52,9 @@ Explore computer fundamentals, office applications, HTML, spreadsheets, programm
 - **GitHub:** [bishoyisantosh](https://github.com/bishoyisantosh)
 - **LinkedIn:** [Santosh Bishoyi](https://www.linkedin.com/in/santosh-bishoyi/)
 - **Learning website:** [Gujarat Student Game Zone](https://bishoyisantosh.github.io/)
-- **Blog:** [BISNEX](https://bisnext.blogspot.com/)
+- **Education blog:** [BISNEX](https://bisnext.blogspot.com/)
+- **Tech & learning blog:** [TechDivit](https://techdivit.blogspot.com/)
+- **TechDivit founder profile:** [About Santosh Bishoyi](https://techdivit.blogspot.com/p/about-us.html)
 
 <details>
 <summary><b>Original animated workspace & GitHub activity</b></summary>
