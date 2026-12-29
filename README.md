@@ -29,6 +29,7 @@ I create practical computer learning resources, interactive quizzes and classroo
 | 📚 Computer education | Computer fundamentals, student resources, quizzes and practical activities |
 | 📊 Office & digital work | Word, Excel, PowerPoint, reports and digital documentation |
 | 🎮 Interactive learning | Browser-based computer games and chapter practice for Classes 9–12 |
+| Programming practice | [Group support tickets by status in Python](https://github.com/bishoyisantosh/SANTOSHBISHOYI-Python-Lab/blob/main/src/2026-12-29/python-groupby-status-board.py) · [Validate device IDs in Java](https://github.com/bishoyisantosh/SANTOSHBISHOYI-Java-Lab/blob/main/src/2026-12-29/java-regex-named-group-lab/Main.java) |
 
 ## 03 / Gujarat Student Game Zone
 
